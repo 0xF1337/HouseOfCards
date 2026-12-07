@@ -20,6 +20,7 @@ OUT = os.path.join(HERE, "public")
 DECKS = [
     ("osint", "osint-deck.json"),
     ("es", "spanish-deck.json"),
+    ("es-l4", "spanish-l4-deck.json"),
 ]
 
 

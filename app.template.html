@@ -844,6 +844,9 @@ $("#dl-clean").onclick = () => download(`${deck().name.replace(/\W+/g,"-").toLow
    - Ein Seed, dessen Tab der Nutzer geloescht hat, kommt nicht zurueck.
    - Karten, die neu in der Quelle stehen, werden ergaenzt; vorhandene
      Karten samt Fortschritt und eigenen Aenderungen bleiben unberuehrt.
+   - Karten, die aus der Quelle verschwunden sind, fliegen raus. Eigene Karten
+     (ohne Seed-ID) bleiben. Wandert eine Karte in ein anderes Deck, behaelt sie
+     ihren Fortschritt.
    Altbestand vor dieser Logik kennt nur das OSINT-Deck und hat es immer
    beim ersten Start bekommen — daher gilt es dort als bereits eingespielt. */
 function syncSeeds(){
@@ -857,6 +860,21 @@ function syncSeeds(){
         legacy.seedIds = (SEEDS[0].cards||[]).map(c=>c.id); }   // geloeschte Karten bleiben weg
     }
   }
+  // Zwei Durchgaenge: erst entfernte Karten einsammeln, dann ergaenzen.
+  // Wandert eine Karte in ein anderes Deck, nimmt sie ihren Fortschritt mit.
+  const moved = {};
+  SEEDS.forEach(s => {
+    const d = Object.values(DB.decks).find(x => x.seed === s.key);
+    if(!d || !Array.isArray(d.seedIds)) return;
+    const live = new Set((s.cards||[]).map(c => c.id));
+    d.seedIds = d.seedIds.filter(id => {
+      if(live.has(id)) return true;
+      if(d.cards[id]) moved[id] = d.cards[id];
+      delete d.cards[id];
+      if(d.current === id) d.current = null;
+      return false;
+    });
+  });
   SEEDS.forEach(s => {
     const src = (s.cards||[]).filter(c => c && ID_OK.test(c.id||""));
     let d = Object.values(DB.decks).find(x => x.seed === s.key);
@@ -873,6 +891,9 @@ function syncSeeds(){
       d.seedIds.push(raw.id);
       if(d.cards[raw.id]) return;
       const c = newCard(raw, 0);
+      const was = moved[raw.id];
+      if(was) Object.assign(c, {box:was.box, due:0, intro:was.intro, mastered:was.mastered,
+                                right:was.right, wrong:was.wrong, lapses:was.lapses});
       if(c.prompt && c.answer) d.cards[c.id] = c;
     });
   });

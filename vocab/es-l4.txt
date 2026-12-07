@@ -1,0 +1,275 @@
+# Lección 4, eigener Tab. Format wie es-vocab.txt.
+# Danach: python3 vocab/gen_spanish.py
+
+# L4
+creer | glauben
+completa | vervollständige | inf: completar
+la ficha | Karteikarte
+compara | vergleiche | inf: comparar
+el / la habitante | Einwohner/in
+el / la ciudadano/-a | Bürger/in
+extranjero/-a | ausländisch
+la temperatura media | Durchschnittstemperatur
+oficial | offiziell
+el kilómetro | Kilometer
+el carril bici | Fahrradweg
+la bici(cleta) | Fahrrad
+la razón | Grund
+antiguo/-a | alt
+aburrido/-a | langweilig
+verde | grün
+el clima | Klima
+el invierno | Winter
+suave | mild
+la media | Durchschnitt, Mittelwert
+el grado | Grad
+hay | es gibt | inf: haber
+la hora de sol | Sonnenstunde
+la hora | Stunde
+el día de luz | Sonnentag
+al año | pro Jahr, jährlich
+aunque | obwohl; selbst wenn
+moverse | sich bewegen | ue
+el tráfico | Verkehr
+un buen sistema | ein gut funktionierendes System
+el transporte público | öffentlicher Nahverkehr
+conectado/-a | verbunden, angeschlossen
+el tren | Zug
+por ejemplo | zum Beispiel
+si | wenn
+el edificio | Gebäude
+emblemático/-a | emblematisch, sinnbildlich, prägend
+la lonja | Auktionshaus, Warenbörse
+el mercado | Markt
+por supuesto | selbstverständlich
+todo un símbolo | ein Symbol schlechthin
+amplio/-a | weit, breit
+cultural | kulturell
+la opción | Option, Möglichkeit
+el tiempo libre | Freizeit
+el espectáculo | Vorstellung, Schauspiel
+de todo tipo | jeglicher Art
+el local | Lokal
+salir por la noche | abends ausgehen
+salir | (hinaus)gehen | g
+el / la amante | Liebhaber/in
+practicar deporte | Sport treiben
+al aire libre | an der frischen Luft
+probar | (aus)probieren | ue
+la horchata | Erdmandelmilch
+tradicional | traditionell
+mediterráneo/-a | Mittelmeer-
+situado/-a | gelegen
+excepcional | außergewöhnlich
+el mar | Meer
+la montaña | Berg, Gebirge
+la arena | Sand
+blanco/-a | weiß
+la zona natural | Naturraum, naturbelassene Gegend
+la zona | Zone, Gegend
+como | wie
+el parque natural | Naturpark, Naturschutzpark, Naturschutzgebiet
+el lago | See
+¿Y qué decir de …? | Und was lässt sich nicht alles zu … sagen?
+decir | sagen | i, g
+el jardín | Garten
+pasear | spazieren gehen
+busca | suche | inf: buscar
+el texto | Text
+la categoría | Bereich, Kategorie
+elige | wähle | inf: elegir
+el motivo | Grund, Beweggrund
+el destino | Zielort
+marca | markiere | inf: marcar
+para ti | für dich
+la zona verde | Grünfläche, Grünanlage
+amable | liebenswürdig
+lee | lies | inf: leer
+otra vez | nochmals
+la tabla | Tabelle
+alguno/-a | irgendein/e/r
+varios/-as | verschiedene, mehrere
+relacionar | verbinden
+atractivo/-a | attraktiv
+escucha | höre zu | inf: escuchar
+¿En qué orden …? | In welcher Reihenfolge …?
+dar recomendaciones | Empfehlungen geben
+desconectar | abschalten
+la columna | Spalte
+comprobar | überprüfen | ue
+el bar de copas | Cocktailbar
+el concierto | Konzert
+el barrio | Stadtviertel
+la plaza de toros | Stierkampfarena
+conocer | kennen | zc
+tomar una decisión | eine Entscheidung treffen
+por excelencia | schlechthin
+el alquiler | Miete
+la habitación | Zimmer
+unos/-as | ungefähr | vor Zahlenangaben
+tanto como | so viel wie
+el comercio | Geschäft, Gewerbe
+la vida social | soziales Leben, Gesellschaftsleben
+lejos (de) | weit (von)
+el tranvía | Straßenbahn
+el autobús | Bus
+Es verdad. | Es ist wahr.
+la verdad | Wahrheit
+tanto/-a … como | so viel/e … wie
+sin embargo | jedoch, trotzdem
+la tradición | Tradition
+los edificios más famosos | die berühmtesten Gebäude
+la tienda de ropa | Bekleidungsgeschäft
+innovador | innovativ, innovationsfreudig
+a partir de | ab
+el norte | Norden
+auténtico/-a | echt, authentisch
+a cambio | dafür, im Austausch
+más baratos que | billiger als
+entre | zwischen
+el verano | Sommer
+la tranquilidad | Ruhe
+referirse a | sich beziehen auf | ie
+menos estudiantes que | weniger Studenten als
+tan … como | so … wie
+costar | kosten | ue
+explica | erkläre | inf: explicar
+la lista | Liste
+la tarea | Aufgabe
+correspondiente | entsprechend
+abrir una cuenta | ein Konto eröffnen
+la clase de yoga | Yoga-Unterricht
+empadronarse | sich (beim Einwohnermeldeamt) anmelden
+el bono de transporte | Monatskarte für den Nahverkehr
+recoger | abholen
+enviar | schicken
+el paquete | Paket
+la cita para el médico | Arzttermin
+el / la médico/-a | Arzt / Ärztin
+el ayuntamiento | Rathaus
+el banco | Bank
+el gimnasio | Fitnessstudio; Turnhalle
+el centro de salud | Gesundheitszentrum
+Correos | Post(amt)
+el estanco | Tabakladen
+el establecimiento | Geschäft, Laden, Einrichtung
+gratis | gratis, umsonst
+el descuento | (Preis-)Nachlass
+por eso | deshalb
+asignar | zuweisen, zuteilen
+el supermercado | Supermarkt
+todo el día | den ganzen Tag
+igual | gleich
+hacer la compra | den Einkauf machen, einkaufen gehen | g
+ver una película | einen Film schauen
+venir | kommen | g, ie
+llegar | (an)kommen
+la forma de llegar | Anfahrtsmöglichkeit, Anreisemöglichkeit
+sostenible | nachhaltig
+a pie | zu Fuß
+ecológico/-a | ökologisch
+la hora punta | Stoßzeit, Hauptverkehrszeit
+saludable | gesund
+el trayecto | Strecke, Weg
+silencioso/-a | leise, lautlos
+limpio/-a | sauber
+el medio de transporte | Verkehrsmittel
+ir | gehen, fahren | yo voy
+la distancia | Entfernung
+tomar el autobús / el metro | den Bus / die U-Bahn nehmen
+la línea | Linie
+el coche | Auto
+compartir viaje | Mitfahrgelegenheit bieten / nutzen
+la página web | Website
+la definición | Definition
+contaminar | verunreinigen, verschmutzen
+causar | verursachen
+el ruido | Lärm
+primero | zuerst
+luego | danach
+al final | am Ende, schließlich
+bajar | aussteigen
+la parada | Haltestelle
+la estación | Station
+tener que + inf | müssen | g, ie
+cambiar | umsteigen
+identifica | finde und bestimme | inf: identificar
+el plano | Plan
+la planta | Etage
+la planta baja | Erdgeschoss
+el salón de actos | Audimax
+el decanato | Dekanat
+(la oficina de) relaciones internacionales | Akademisches Auslandsamt
+la secretaría | Sekretariat
+la entrada | Eingang
+la primera planta | erstes Obergeschoss
+la sala de estudios | Studiensaal, Lernraum
+la fotocopiadora | Fotokopierer
+los servicios | Toiletten | pl
+la escalera | Treppe
+el ascensor | Aufzug
+la zona wifi | WLAN-Bereich
+la conserjería | Hausmeisterloge, Pförtnerei
+di | sage | inf: decir
+a la derecha (de) | rechts (von)
+enfrente (de) | gegenüber (von)
+segundo/-a | zweite/r/s
+tercero/-a | dritte/r/s
+cuarto/-a | vierte/r/s
+fíjate (en) | achte auf | inf: fijarse
+la expresión | Ausdruck
+en negrita | fett gedruckt
+a la izquierda (de) | links (von)
+detrás (de) | (da)hinten
+delante (de) | (da)vorne
+al lado (de) | (da)neben
+¿Para ir a …? | Wie kommt man nach …?
+por favor | bitte
+Perdona. | Entschuldige bitte.
+perdonar | entschuldigen
+Oye. | Hör mal. | inf: oír
+oír | hören | g
+girar | abbiegen
+cruzar | überqueren
+el patio | Hof
+subir (a) | hinaufgehen
+seguir | weitergehen | i
+hasta | bis
+el final | Ende
+bajar | hinuntergehen
+mostrar | zeigen | ue
+¿Cuándo? | Wann?
+tener clases | Unterricht haben | g, ie
+de visita | zu Besuch
+la psicología | Psychologie
+el plato combinado | ein einziger Teller mit verschiedenen Gerichten
+(el) junio | Juni
+(el) octubre | Oktober
+hablar por teléfono | telefonieren
+haz | mache | inf: hacer
+hacer preguntas | Fragen stellen | g
+la localización | Standort
+la norma | Norm, Richtlinie, Vorschrift
+la costumbre | Gewohnheit, Brauch
+el desierto | Wüste
+llueve | es regnet | inf: llover
+el centro histórico | historisches Stadtzentrum
+el Patrimonio de la Humanidad | Welterbe
+la costa | Küste
+el / la más usado/-a | der / die / das meist verwendete
+diario/-a | täglich
+principal | Haupt-
+la ciclovía | Radweg | LA
+actualmente | zurzeit
+interconectado/-a | verknüpft, untereinander verbunden
+el auto | Auto | LA
+la ventaja | Vorteil
+el medio ambiente | Umwelt
+promocionar | fördern, werben für
+organizar | organisieren
+todos los domingos | jeden Sonntag
+la avenida | Allee, breite Straße
+el / la ciclista | Radfahrer/in
+la idea es | es geht darum
+transformar | verwandeln
+caminar | gehen, wandern

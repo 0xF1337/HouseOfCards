@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt spanish-deck.json aus vocab/es-vocab.txt.
+"""Erzeugt die Spanisch-Decks aus den Quelldateien in DECKS.
 
 Jede Vokabel wird zu zwei reinen Karteikarten (keine Distraktoren):
   DE→ES  Frage deutsch,  Antwort spanisch
@@ -20,8 +20,14 @@ import sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "es-vocab.txt")
-OUT = os.path.join(HERE, "..", "spanish-deck.json")
+ROOT = os.path.join(HERE, "..")
+
+# (Quelle in vocab/, Ausgabe im Repo-Root, Name des Tabs).
+# Jede Datei wird ein eigener Tab; build.py muss die Ausgabe in DECKS kennen.
+DECKS = [
+    ("es-vocab.txt", "spanish-deck.json", "Español"),
+    ("es-l4.txt", "spanish-l4-deck.json", "Lección 4"),
+]
 
 LABEL = {"LA": "lateinamerikanisch", "Chile": "chilenisch", "f": "feminines Substantiv (trotz el)",
          "m": "maskulin", "pl": "nur Plural", "fam": "umgangssprachlich"}
@@ -44,9 +50,9 @@ def explain(note):
     return note
 
 
-def parse():
+def parse(src):
     rows, lesson = [], None
-    for n, line in enumerate(open(SRC, encoding="utf-8"), 1):
+    for n, line in enumerate(open(src, encoding="utf-8"), 1):
         line = line.strip()
         if not line:
             continue
@@ -57,7 +63,7 @@ def parse():
             continue
         parts = [p.strip() for p in line.split("|")]
         if len(parts) not in (2, 3) or not parts[0] or not parts[1] or not lesson:
-            sys.exit("Zeile %d kaputt: %r" % (n, line))
+            sys.exit("%s Zeile %d kaputt: %r" % (os.path.basename(src), n, line))
         rows.append((lesson, parts[0], parts[1], parts[2] if len(parts) == 3 else ""))
     return rows
 
@@ -66,8 +72,8 @@ def key(s):
     return re.sub(r"\s+", " ", s.lower()).strip(" .")
 
 
-def main():
-    rows, seen, uniq = parse(), set(), []
+def build(src, out, name):
+    rows, seen, uniq = parse(os.path.join(HERE, src)), set(), []
     for r in rows:                                   # exakte Dubletten je Lektion raus
         k = (r[0], r[1], r[2])
         if k not in seen:
@@ -97,15 +103,21 @@ def main():
                 "explanation": expl,
             })
 
-    ids = [c["id"] for c in cards]
-    if len(ids) != len(set(ids)):
-        sys.exit("ID-Kollision")
-    json.dump({"name": "Español", "cards": cards},
-              open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    json.dump({"name": name, "cards": cards},
+              open(os.path.join(ROOT, out), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     per = defaultdict(int)
     for lesson, *_ in uniq:
         per[lesson] += 1
-    print("%d Vokabeln, %d Karten  %s" % (len(uniq), len(cards), dict(per)))
+    print("%-22s %4d Vokabeln, %4d Karten  %s" % (out, len(uniq), len(cards), dict(per)))
+    return [c["id"] for c in cards]
+
+
+def main():
+    ids = []
+    for src, out, name in DECKS:
+        ids += build(src, out, name)
+    if len(ids) != len(set(ids)):
+        sys.exit("ID-Kollision zwischen den Decks")
 
 
 if __name__ == "__main__":

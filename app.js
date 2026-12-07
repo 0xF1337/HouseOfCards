@@ -3084,7 +3084,7 @@ const SEEDS = [
         "prompt": "el grado",
         "answer": "(akademischer) Grad",
         "distractors": [],
-        "explanation": "Auch: Grad"
+        "explanation": ""
       },
       {
         "id": "es-l1-b8a3401c-d",
@@ -5340,7 +5340,7 @@ const SEEDS = [
         "prompt": "como",
         "answer": "als",
         "distractors": [],
-        "explanation": "Auch: wie"
+        "explanation": ""
       },
       {
         "id": "es-l1-978ce833-d",
@@ -10500,7 +10500,7 @@ const SEEDS = [
         "prompt": "Fahrrad",
         "answer": "la cleta",
         "distractors": [],
-        "explanation": "chilenisch; Auch: la bici(cleta)"
+        "explanation": "chilenisch"
       },
       {
         "id": "es-l2-76984a9a-s",
@@ -10732,7 +10732,7 @@ const SEEDS = [
         "prompt": "el / la habitante",
         "answer": "Einwohner",
         "distractors": [],
-        "explanation": "Auch: Einwohner/in"
+        "explanation": ""
       },
       {
         "id": "es-l2-677099b7-d",
@@ -16461,7 +16461,13 @@ const SEEDS = [
         "answer": "volkstümlich",
         "distractors": [],
         "explanation": "Auch: beliebt"
-      },
+      }
+    ]
+  },
+  {
+    "key": "es-l4",
+    "name": "Lección 4",
+    "cards": [
       {
         "id": "es-l4-4ef80605-d",
         "tag": "L4 · DE→ES",
@@ -16540,7 +16546,7 @@ const SEEDS = [
         "prompt": "el / la habitante",
         "answer": "Einwohner/in",
         "distractors": [],
-        "explanation": "Auch: Einwohner"
+        "explanation": ""
       },
       {
         "id": "es-l4-a04a49bf-d",
@@ -16644,7 +16650,7 @@ const SEEDS = [
         "prompt": "Fahrrad",
         "answer": "la bici(cleta)",
         "distractors": [],
-        "explanation": "Auch: la cleta"
+        "explanation": ""
       },
       {
         "id": "es-l4-25c2fccc-s",
@@ -16796,7 +16802,7 @@ const SEEDS = [
         "prompt": "el grado",
         "answer": "Grad",
         "distractors": [],
-        "explanation": "Auch: (akademischer) Grad"
+        "explanation": ""
       },
       {
         "id": "es-l4-7e53aa9f-d",
@@ -16844,7 +16850,7 @@ const SEEDS = [
         "prompt": "la hora",
         "answer": "Stunde",
         "distractors": [],
-        "explanation": "Auch: Uhrzeit"
+        "explanation": ""
       },
       {
         "id": "es-l4-a8f3e10b-d",
@@ -17516,7 +17522,7 @@ const SEEDS = [
         "prompt": "como",
         "answer": "wie",
         "distractors": [],
-        "explanation": "Auch: als"
+        "explanation": ""
       },
       {
         "id": "es-l4-5af91d26-d",
@@ -17883,6 +17889,2918 @@ const SEEDS = [
         "tag": "L4 · ES→DE",
         "prompt": "atractivo/-a",
         "answer": "attraktiv",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-30c5b372-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "höre zu",
+        "answer": "escucha",
+        "distractors": [],
+        "explanation": "Infinitiv: escuchar"
+      },
+      {
+        "id": "es-l4-30c5b372-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "escucha",
+        "answer": "höre zu",
+        "distractors": [],
+        "explanation": "Infinitiv: escuchar"
+      },
+      {
+        "id": "es-l4-da814397-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "In welcher Reihenfolge …?",
+        "answer": "¿En qué orden …?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-da814397-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "¿En qué orden …?",
+        "answer": "In welcher Reihenfolge …?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4d4c93c-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Empfehlungen geben",
+        "answer": "dar recomendaciones",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4d4c93c-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "dar recomendaciones",
+        "answer": "Empfehlungen geben",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c073dad3-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "abschalten",
+        "answer": "desconectar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c073dad3-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "desconectar",
+        "answer": "abschalten",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7c74fef8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Spalte",
+        "answer": "la columna",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7c74fef8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la columna",
+        "answer": "Spalte",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-888054f3-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "überprüfen",
+        "answer": "comprobar",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-888054f3-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "comprobar",
+        "answer": "überprüfen",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-232e3d88-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Cocktailbar",
+        "answer": "el bar de copas",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-232e3d88-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el bar de copas",
+        "answer": "Cocktailbar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-78da8ff9-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Konzert",
+        "answer": "el concierto",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-78da8ff9-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el concierto",
+        "answer": "Konzert",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc0e8b5c-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Stadtviertel",
+        "answer": "el barrio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc0e8b5c-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el barrio",
+        "answer": "Stadtviertel",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a8956885-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Stierkampfarena",
+        "answer": "la plaza de toros",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a8956885-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la plaza de toros",
+        "answer": "Stierkampfarena",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0c6ad87b-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "kennen",
+        "answer": "conocer",
+        "distractors": [],
+        "explanation": "unregelmäßig (zc)"
+      },
+      {
+        "id": "es-l4-0c6ad87b-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "conocer",
+        "answer": "kennen",
+        "distractors": [],
+        "explanation": "unregelmäßig (zc)"
+      },
+      {
+        "id": "es-l4-5a5d8188-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "eine Entscheidung treffen",
+        "answer": "tomar una decisión",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5a5d8188-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tomar una decisión",
+        "answer": "eine Entscheidung treffen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f6f9ed43-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "schlechthin",
+        "answer": "por excelencia",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f6f9ed43-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "por excelencia",
+        "answer": "schlechthin",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-8c34392e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Miete",
+        "answer": "el alquiler",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-8c34392e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el alquiler",
+        "answer": "Miete",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-097d9245-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Zimmer",
+        "answer": "la habitación",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-097d9245-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la habitación",
+        "answer": "Zimmer",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-262cc1a6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "ungefähr",
+        "answer": "unos/-as",
+        "distractors": [],
+        "explanation": "vor Zahlenangaben"
+      },
+      {
+        "id": "es-l4-262cc1a6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "unos/-as",
+        "answer": "ungefähr",
+        "distractors": [],
+        "explanation": "vor Zahlenangaben"
+      },
+      {
+        "id": "es-l4-57681e7a-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "so viel wie",
+        "answer": "tanto como",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-57681e7a-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tanto como",
+        "answer": "so viel wie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-431da98f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Geschäft, Gewerbe",
+        "answer": "el comercio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-431da98f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el comercio",
+        "answer": "Geschäft, Gewerbe",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d0bf09d0-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "soziales Leben, Gesellschaftsleben",
+        "answer": "la vida social",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d0bf09d0-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la vida social",
+        "answer": "soziales Leben, Gesellschaftsleben",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-cad7deaf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "weit (von)",
+        "answer": "lejos (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-cad7deaf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "lejos (de)",
+        "answer": "weit (von)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a2e413ec-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Straßenbahn",
+        "answer": "el tranvía",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a2e413ec-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el tranvía",
+        "answer": "Straßenbahn",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e6dc1a76-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Bus",
+        "answer": "el autobús",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e6dc1a76-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el autobús",
+        "answer": "Bus",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3c2cc0ee-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Es ist wahr.",
+        "answer": "Es verdad.",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3c2cc0ee-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "Es verdad.",
+        "answer": "Es ist wahr.",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-29ed236d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Wahrheit",
+        "answer": "la verdad",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-29ed236d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la verdad",
+        "answer": "Wahrheit",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3a504b2e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "so viel/e … wie",
+        "answer": "tanto/-a … como",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3a504b2e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tanto/-a … como",
+        "answer": "so viel/e … wie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d8ad1de5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "jedoch, trotzdem",
+        "answer": "sin embargo",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d8ad1de5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "sin embargo",
+        "answer": "jedoch, trotzdem",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-024a08ed-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Tradition",
+        "answer": "la tradición",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-024a08ed-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la tradición",
+        "answer": "Tradition",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-20d9255f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "die berühmtesten Gebäude",
+        "answer": "los edificios más famosos",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-20d9255f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "los edificios más famosos",
+        "answer": "die berühmtesten Gebäude",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fb434b75-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Bekleidungsgeschäft",
+        "answer": "la tienda de ropa",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fb434b75-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la tienda de ropa",
+        "answer": "Bekleidungsgeschäft",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-82c67477-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "innovativ, innovationsfreudig",
+        "answer": "innovador",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-82c67477-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "innovador",
+        "answer": "innovativ, innovationsfreudig",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e6eaf64e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "ab",
+        "answer": "a partir de",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e6eaf64e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "a partir de",
+        "answer": "ab",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4caab92-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Norden",
+        "answer": "el norte",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4caab92-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el norte",
+        "answer": "Norden",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e5ab42b9-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "echt, authentisch",
+        "answer": "auténtico/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e5ab42b9-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "auténtico/-a",
+        "answer": "echt, authentisch",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-aceb5e8b-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "dafür, im Austausch",
+        "answer": "a cambio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-aceb5e8b-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "a cambio",
+        "answer": "dafür, im Austausch",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-cc443542-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "billiger als",
+        "answer": "más baratos que",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-cc443542-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "más baratos que",
+        "answer": "billiger als",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b01b59bf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zwischen",
+        "answer": "entre",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b01b59bf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "entre",
+        "answer": "zwischen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ec8c5bcb-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Sommer",
+        "answer": "el verano",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ec8c5bcb-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el verano",
+        "answer": "Sommer",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1fce6cac-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Ruhe",
+        "answer": "la tranquilidad",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1fce6cac-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la tranquilidad",
+        "answer": "Ruhe",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6f9f71d6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "sich beziehen auf",
+        "answer": "referirse a",
+        "distractors": [],
+        "explanation": "unregelmäßig (ie)"
+      },
+      {
+        "id": "es-l4-6f9f71d6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "referirse a",
+        "answer": "sich beziehen auf",
+        "distractors": [],
+        "explanation": "unregelmäßig (ie)"
+      },
+      {
+        "id": "es-l4-ea29ab5e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "weniger Studenten als",
+        "answer": "menos estudiantes que",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ea29ab5e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "menos estudiantes que",
+        "answer": "weniger Studenten als",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fdff3677-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "so … wie",
+        "answer": "tan … como",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fdff3677-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tan … como",
+        "answer": "so … wie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4d025585-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "kosten",
+        "answer": "costar",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-4d025585-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "costar",
+        "answer": "kosten",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-b887fd55-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "erkläre",
+        "answer": "explica",
+        "distractors": [],
+        "explanation": "Infinitiv: explicar"
+      },
+      {
+        "id": "es-l4-b887fd55-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "explica",
+        "answer": "erkläre",
+        "distractors": [],
+        "explanation": "Infinitiv: explicar"
+      },
+      {
+        "id": "es-l4-cd8d3136-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Liste",
+        "answer": "la lista",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-cd8d3136-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la lista",
+        "answer": "Liste",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f0e71a2f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Aufgabe",
+        "answer": "la tarea",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f0e71a2f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la tarea",
+        "answer": "Aufgabe",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-71b4ac99-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "entsprechend",
+        "answer": "correspondiente",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-71b4ac99-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "correspondiente",
+        "answer": "entsprechend",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bfff30e0-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "ein Konto eröffnen",
+        "answer": "abrir una cuenta",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bfff30e0-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "abrir una cuenta",
+        "answer": "ein Konto eröffnen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3880eab5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Yoga-Unterricht",
+        "answer": "la clase de yoga",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3880eab5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la clase de yoga",
+        "answer": "Yoga-Unterricht",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c76c3e25-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "sich (beim Einwohnermeldeamt) anmelden",
+        "answer": "empadronarse",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c76c3e25-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "empadronarse",
+        "answer": "sich (beim Einwohnermeldeamt) anmelden",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-51dd6d8a-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Monatskarte für den Nahverkehr",
+        "answer": "el bono de transporte",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-51dd6d8a-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el bono de transporte",
+        "answer": "Monatskarte für den Nahverkehr",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-525a6f08-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "abholen",
+        "answer": "recoger",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-525a6f08-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "recoger",
+        "answer": "abholen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9003da0f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "schicken",
+        "answer": "enviar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9003da0f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "enviar",
+        "answer": "schicken",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b575f036-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Paket",
+        "answer": "el paquete",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b575f036-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el paquete",
+        "answer": "Paket",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4b985aa-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Arzttermin",
+        "answer": "la cita para el médico",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c4b985aa-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la cita para el médico",
+        "answer": "Arzttermin",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-acbdb986-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Arzt / Ärztin",
+        "answer": "el / la médico/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-acbdb986-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el / la médico/-a",
+        "answer": "Arzt / Ärztin",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-28e4abc7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Rathaus",
+        "answer": "el ayuntamiento",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-28e4abc7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el ayuntamiento",
+        "answer": "Rathaus",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e07d0ed8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Bank",
+        "answer": "el banco",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e07d0ed8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el banco",
+        "answer": "Bank",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5ef9f0f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Fitnessstudio; Turnhalle",
+        "answer": "el gimnasio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5ef9f0f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el gimnasio",
+        "answer": "Fitnessstudio; Turnhalle",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-09da336d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Gesundheitszentrum",
+        "answer": "el centro de salud",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-09da336d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el centro de salud",
+        "answer": "Gesundheitszentrum",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-759d7099-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Post(amt)",
+        "answer": "Correos",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-759d7099-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "Correos",
+        "answer": "Post(amt)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1f298b24-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Tabakladen",
+        "answer": "el estanco",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1f298b24-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el estanco",
+        "answer": "Tabakladen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-088f7540-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Geschäft, Laden, Einrichtung",
+        "answer": "el establecimiento",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-088f7540-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el establecimiento",
+        "answer": "Geschäft, Laden, Einrichtung",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-600e0e1e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gratis, umsonst",
+        "answer": "gratis",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-600e0e1e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "gratis",
+        "answer": "gratis, umsonst",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-32459bfb-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "(Preis-)Nachlass",
+        "answer": "el descuento",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-32459bfb-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el descuento",
+        "answer": "(Preis-)Nachlass",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c2849a9c-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "deshalb",
+        "answer": "por eso",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c2849a9c-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "por eso",
+        "answer": "deshalb",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-94aab33d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zuweisen, zuteilen",
+        "answer": "asignar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-94aab33d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "asignar",
+        "answer": "zuweisen, zuteilen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d866e205-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Supermarkt",
+        "answer": "el supermercado",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d866e205-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el supermercado",
+        "answer": "Supermarkt",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-258bfd3e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "den ganzen Tag",
+        "answer": "todo el día",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-258bfd3e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "todo el día",
+        "answer": "den ganzen Tag",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9221da63-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gleich",
+        "answer": "igual",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9221da63-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "igual",
+        "answer": "gleich",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fae4e268-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "den Einkauf machen, einkaufen gehen",
+        "answer": "hacer la compra",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-fae4e268-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "hacer la compra",
+        "answer": "den Einkauf machen, einkaufen gehen",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-f1301868-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "einen Film schauen",
+        "answer": "ver una película",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f1301868-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "ver una película",
+        "answer": "einen Film schauen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-14852167-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "kommen",
+        "answer": "venir",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-14852167-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "venir",
+        "answer": "kommen",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-dacee1dc-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "(an)kommen",
+        "answer": "llegar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-dacee1dc-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "llegar",
+        "answer": "(an)kommen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b0c3d8b7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Anfahrtsmöglichkeit, Anreisemöglichkeit",
+        "answer": "la forma de llegar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b0c3d8b7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la forma de llegar",
+        "answer": "Anfahrtsmöglichkeit, Anreisemöglichkeit",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0c5ed130-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "nachhaltig",
+        "answer": "sostenible",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0c5ed130-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "sostenible",
+        "answer": "nachhaltig",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-8fa231c8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zu Fuß",
+        "answer": "a pie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-8fa231c8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "a pie",
+        "answer": "zu Fuß",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bc7d2ad3-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "ökologisch",
+        "answer": "ecológico/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bc7d2ad3-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "ecológico/-a",
+        "answer": "ökologisch",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9039fde8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Stoßzeit, Hauptverkehrszeit",
+        "answer": "la hora punta",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9039fde8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la hora punta",
+        "answer": "Stoßzeit, Hauptverkehrszeit",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d6826b07-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gesund",
+        "answer": "saludable",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d6826b07-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "saludable",
+        "answer": "gesund",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-405a53bd-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Strecke, Weg",
+        "answer": "el trayecto",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-405a53bd-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el trayecto",
+        "answer": "Strecke, Weg",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b4c8bf21-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "leise, lautlos",
+        "answer": "silencioso/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b4c8bf21-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "silencioso/-a",
+        "answer": "leise, lautlos",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-aeb40dbf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "sauber",
+        "answer": "limpio/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-aeb40dbf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "limpio/-a",
+        "answer": "sauber",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-eed3003b-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Verkehrsmittel",
+        "answer": "el medio de transporte",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-eed3003b-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el medio de transporte",
+        "answer": "Verkehrsmittel",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-43da62d6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gehen, fahren",
+        "answer": "ir",
+        "distractors": [],
+        "explanation": "1. Person: yo voy"
+      },
+      {
+        "id": "es-l4-43da62d6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "ir",
+        "answer": "gehen, fahren",
+        "distractors": [],
+        "explanation": "1. Person: yo voy"
+      },
+      {
+        "id": "es-l4-65a06b6d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Entfernung",
+        "answer": "la distancia",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-65a06b6d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la distancia",
+        "answer": "Entfernung",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1c15445f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "den Bus / die U-Bahn nehmen",
+        "answer": "tomar el autobús / el metro",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1c15445f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tomar el autobús / el metro",
+        "answer": "den Bus / die U-Bahn nehmen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4afa9c49-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Linie",
+        "answer": "la línea",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4afa9c49-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la línea",
+        "answer": "Linie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-20e9f201-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Auto",
+        "answer": "el coche",
+        "distractors": [],
+        "explanation": "Auch: el auto"
+      },
+      {
+        "id": "es-l4-20e9f201-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el coche",
+        "answer": "Auto",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5f6e41c8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Mitfahrgelegenheit bieten / nutzen",
+        "answer": "compartir viaje",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5f6e41c8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "compartir viaje",
+        "answer": "Mitfahrgelegenheit bieten / nutzen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-eacfd374-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Website",
+        "answer": "la página web",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-eacfd374-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la página web",
+        "answer": "Website",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-769feadc-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Definition",
+        "answer": "la definición",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-769feadc-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la definición",
+        "answer": "Definition",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5e5dcf94-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "verunreinigen, verschmutzen",
+        "answer": "contaminar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5e5dcf94-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "contaminar",
+        "answer": "verunreinigen, verschmutzen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-896e82b8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "verursachen",
+        "answer": "causar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-896e82b8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "causar",
+        "answer": "verursachen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3e99720d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Lärm",
+        "answer": "el ruido",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3e99720d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el ruido",
+        "answer": "Lärm",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-39ff9980-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zuerst",
+        "answer": "primero",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-39ff9980-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "primero",
+        "answer": "zuerst",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3870e4d5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "danach",
+        "answer": "luego",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3870e4d5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "luego",
+        "answer": "danach",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ae49eca6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "am Ende, schließlich",
+        "answer": "al final",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ae49eca6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "al final",
+        "answer": "am Ende, schließlich",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5291f55-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "aussteigen",
+        "answer": "bajar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5291f55-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "bajar",
+        "answer": "aussteigen",
+        "distractors": [],
+        "explanation": "Auch: hinuntergehen"
+      },
+      {
+        "id": "es-l4-4edbe2a1-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Haltestelle",
+        "answer": "la parada",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4edbe2a1-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la parada",
+        "answer": "Haltestelle",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-470f4d32-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Station",
+        "answer": "la estación",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-470f4d32-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la estación",
+        "answer": "Station",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5d2dc180-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "müssen",
+        "answer": "tener que + inf",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-5d2dc180-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tener que + inf",
+        "answer": "müssen",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-527d6c65-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "umsteigen",
+        "answer": "cambiar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-527d6c65-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "cambiar",
+        "answer": "umsteigen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5fb5e8f9-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "finde und bestimme",
+        "answer": "identifica",
+        "distractors": [],
+        "explanation": "Infinitiv: identificar"
+      },
+      {
+        "id": "es-l4-5fb5e8f9-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "identifica",
+        "answer": "finde und bestimme",
+        "distractors": [],
+        "explanation": "Infinitiv: identificar"
+      },
+      {
+        "id": "es-l4-e5af2c2b-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Plan",
+        "answer": "el plano",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e5af2c2b-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el plano",
+        "answer": "Plan",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fcfc7597-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Etage",
+        "answer": "la planta",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fcfc7597-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la planta",
+        "answer": "Etage",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6e2d2d1e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Erdgeschoss",
+        "answer": "la planta baja",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6e2d2d1e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la planta baja",
+        "answer": "Erdgeschoss",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f0aa2cc7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Audimax",
+        "answer": "el salón de actos",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f0aa2cc7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el salón de actos",
+        "answer": "Audimax",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1345bac1-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Dekanat",
+        "answer": "el decanato",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1345bac1-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el decanato",
+        "answer": "Dekanat",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ca47e38c-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Akademisches Auslandsamt",
+        "answer": "(la oficina de) relaciones internacionales",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ca47e38c-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "(la oficina de) relaciones internacionales",
+        "answer": "Akademisches Auslandsamt",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d9bba701-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Sekretariat",
+        "answer": "la secretaría",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d9bba701-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la secretaría",
+        "answer": "Sekretariat",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d2b40ed5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Eingang",
+        "answer": "la entrada",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d2b40ed5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la entrada",
+        "answer": "Eingang",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c70ac983-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "erstes Obergeschoss",
+        "answer": "la primera planta",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c70ac983-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la primera planta",
+        "answer": "erstes Obergeschoss",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7cec7d0b-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Studiensaal, Lernraum",
+        "answer": "la sala de estudios",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7cec7d0b-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la sala de estudios",
+        "answer": "Studiensaal, Lernraum",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-74c7c129-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Fotokopierer",
+        "answer": "la fotocopiadora",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-74c7c129-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la fotocopiadora",
+        "answer": "Fotokopierer",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-81bc85bf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Toiletten",
+        "answer": "los servicios",
+        "distractors": [],
+        "explanation": "nur Plural"
+      },
+      {
+        "id": "es-l4-81bc85bf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "los servicios",
+        "answer": "Toiletten",
+        "distractors": [],
+        "explanation": "nur Plural"
+      },
+      {
+        "id": "es-l4-842fa06d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Treppe",
+        "answer": "la escalera",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-842fa06d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la escalera",
+        "answer": "Treppe",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e9365117-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Aufzug",
+        "answer": "el ascensor",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-e9365117-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el ascensor",
+        "answer": "Aufzug",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-80c3f31a-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "WLAN-Bereich",
+        "answer": "la zona wifi",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-80c3f31a-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la zona wifi",
+        "answer": "WLAN-Bereich",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7a53a894-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Hausmeisterloge, Pförtnerei",
+        "answer": "la conserjería",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7a53a894-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la conserjería",
+        "answer": "Hausmeisterloge, Pförtnerei",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-60ef251d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "sage",
+        "answer": "di",
+        "distractors": [],
+        "explanation": "Infinitiv: decir"
+      },
+      {
+        "id": "es-l4-60ef251d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "di",
+        "answer": "sage",
+        "distractors": [],
+        "explanation": "Infinitiv: decir"
+      },
+      {
+        "id": "es-l4-42c18b30-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "rechts (von)",
+        "answer": "a la derecha (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-42c18b30-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "a la derecha (de)",
+        "answer": "rechts (von)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d33ee99d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gegenüber (von)",
+        "answer": "enfrente (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-d33ee99d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "enfrente (de)",
+        "answer": "gegenüber (von)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-66351ea8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zweite/r/s",
+        "answer": "segundo/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-66351ea8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "segundo/-a",
+        "answer": "zweite/r/s",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9c03bf08-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "dritte/r/s",
+        "answer": "tercero/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9c03bf08-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tercero/-a",
+        "answer": "dritte/r/s",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ff5103c1-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "vierte/r/s",
+        "answer": "cuarto/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ff5103c1-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "cuarto/-a",
+        "answer": "vierte/r/s",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-09d85449-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "achte auf",
+        "answer": "fíjate (en)",
+        "distractors": [],
+        "explanation": "Infinitiv: fijarse"
+      },
+      {
+        "id": "es-l4-09d85449-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "fíjate (en)",
+        "answer": "achte auf",
+        "distractors": [],
+        "explanation": "Infinitiv: fijarse"
+      },
+      {
+        "id": "es-l4-3f91ca38-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Ausdruck",
+        "answer": "la expresión",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-3f91ca38-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la expresión",
+        "answer": "Ausdruck",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-00c32ab7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "fett gedruckt",
+        "answer": "en negrita",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-00c32ab7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "en negrita",
+        "answer": "fett gedruckt",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5d1c29fc-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "links (von)",
+        "answer": "a la izquierda (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5d1c29fc-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "a la izquierda (de)",
+        "answer": "links (von)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f6c53a59-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "(da)hinten",
+        "answer": "detrás (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f6c53a59-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "detrás (de)",
+        "answer": "(da)hinten",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-68a08b23-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "(da)vorne",
+        "answer": "delante (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-68a08b23-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "delante (de)",
+        "answer": "(da)vorne",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-019676d5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "(da)neben",
+        "answer": "al lado (de)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-019676d5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "al lado (de)",
+        "answer": "(da)neben",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-432e13dd-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Wie kommt man nach …?",
+        "answer": "¿Para ir a …?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-432e13dd-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "¿Para ir a …?",
+        "answer": "Wie kommt man nach …?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1978d53f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "bitte",
+        "answer": "por favor",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1978d53f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "por favor",
+        "answer": "bitte",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b5f4959d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Entschuldige bitte.",
+        "answer": "Perdona.",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b5f4959d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "Perdona.",
+        "answer": "Entschuldige bitte.",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b99a91f5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "entschuldigen",
+        "answer": "perdonar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b99a91f5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "perdonar",
+        "answer": "entschuldigen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-50d12e70-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Hör mal.",
+        "answer": "Oye.",
+        "distractors": [],
+        "explanation": "Infinitiv: oír"
+      },
+      {
+        "id": "es-l4-50d12e70-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "Oye.",
+        "answer": "Hör mal.",
+        "distractors": [],
+        "explanation": "Infinitiv: oír"
+      },
+      {
+        "id": "es-l4-41680345-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "hören",
+        "answer": "oír",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-41680345-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "oír",
+        "answer": "hören",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-6ee9075a-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "abbiegen",
+        "answer": "girar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6ee9075a-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "girar",
+        "answer": "abbiegen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5e1b849-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "überqueren",
+        "answer": "cruzar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c5e1b849-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "cruzar",
+        "answer": "überqueren",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c354a35c-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Hof",
+        "answer": "el patio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c354a35c-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el patio",
+        "answer": "Hof",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-91f86998-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "hinaufgehen",
+        "answer": "subir (a)",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-91f86998-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "subir (a)",
+        "answer": "hinaufgehen",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-de5bc772-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "weitergehen",
+        "answer": "seguir",
+        "distractors": [],
+        "explanation": "unregelmäßig (i)"
+      },
+      {
+        "id": "es-l4-de5bc772-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "seguir",
+        "answer": "weitergehen",
+        "distractors": [],
+        "explanation": "unregelmäßig (i)"
+      },
+      {
+        "id": "es-l4-58762325-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "bis",
+        "answer": "hasta",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-58762325-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "hasta",
+        "answer": "bis",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-20f2d549-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Ende",
+        "answer": "el final",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-20f2d549-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el final",
+        "answer": "Ende",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-32c9e7c4-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "hinuntergehen",
+        "answer": "bajar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-32c9e7c4-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "bajar",
+        "answer": "hinuntergehen",
+        "distractors": [],
+        "explanation": "Auch: aussteigen"
+      },
+      {
+        "id": "es-l4-0b7f22ce-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zeigen",
+        "answer": "mostrar",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-0b7f22ce-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "mostrar",
+        "answer": "zeigen",
+        "distractors": [],
+        "explanation": "unregelmäßig (ue)"
+      },
+      {
+        "id": "es-l4-709a4712-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Wann?",
+        "answer": "¿Cuándo?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-709a4712-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "¿Cuándo?",
+        "answer": "Wann?",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7add3ae2-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Unterricht haben",
+        "answer": "tener clases",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-7add3ae2-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "tener clases",
+        "answer": "Unterricht haben",
+        "distractors": [],
+        "explanation": "unregelmäßig (g, ie)"
+      },
+      {
+        "id": "es-l4-1bca3dc3-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zu Besuch",
+        "answer": "de visita",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-1bca3dc3-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "de visita",
+        "answer": "zu Besuch",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-62f5dcd6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Psychologie",
+        "answer": "la psicología",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-62f5dcd6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la psicología",
+        "answer": "Psychologie",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5cad12f5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "ein einziger Teller mit verschiedenen Gerichten",
+        "answer": "el plato combinado",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-5cad12f5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el plato combinado",
+        "answer": "ein einziger Teller mit verschiedenen Gerichten",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6dbd1bd1-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Juni",
+        "answer": "(el) junio",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-6dbd1bd1-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "(el) junio",
+        "answer": "Juni",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f452f36e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Oktober",
+        "answer": "(el) octubre",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-f452f36e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "(el) octubre",
+        "answer": "Oktober",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-766044a8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "telefonieren",
+        "answer": "hablar por teléfono",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-766044a8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "hablar por teléfono",
+        "answer": "telefonieren",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-95c28a4f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "mache",
+        "answer": "haz",
+        "distractors": [],
+        "explanation": "Infinitiv: hacer"
+      },
+      {
+        "id": "es-l4-95c28a4f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "haz",
+        "answer": "mache",
+        "distractors": [],
+        "explanation": "Infinitiv: hacer"
+      },
+      {
+        "id": "es-l4-a70632c0-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Fragen stellen",
+        "answer": "hacer preguntas",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-a70632c0-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "hacer preguntas",
+        "answer": "Fragen stellen",
+        "distractors": [],
+        "explanation": "unregelmäßig (g)"
+      },
+      {
+        "id": "es-l4-78a88851-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Standort",
+        "answer": "la localización",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-78a88851-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la localización",
+        "answer": "Standort",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-808b58cf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Norm, Richtlinie, Vorschrift",
+        "answer": "la norma",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-808b58cf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la norma",
+        "answer": "Norm, Richtlinie, Vorschrift",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-13912ce8-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Gewohnheit, Brauch",
+        "answer": "la costumbre",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-13912ce8-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la costumbre",
+        "answer": "Gewohnheit, Brauch",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc53c360-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Wüste",
+        "answer": "el desierto",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc53c360-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el desierto",
+        "answer": "Wüste",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-12ed53bc-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "es regnet",
+        "answer": "llueve",
+        "distractors": [],
+        "explanation": "Infinitiv: llover"
+      },
+      {
+        "id": "es-l4-12ed53bc-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "llueve",
+        "answer": "es regnet",
+        "distractors": [],
+        "explanation": "Infinitiv: llover"
+      },
+      {
+        "id": "es-l4-0138e318-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "historisches Stadtzentrum",
+        "answer": "el centro histórico",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0138e318-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el centro histórico",
+        "answer": "historisches Stadtzentrum",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b1fd9676-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Welterbe",
+        "answer": "el Patrimonio de la Humanidad",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-b1fd9676-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el Patrimonio de la Humanidad",
+        "answer": "Welterbe",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4c9e12a4-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Küste",
+        "answer": "la costa",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4c9e12a4-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la costa",
+        "answer": "Küste",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-243aa6b7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "der / die / das meist verwendete",
+        "answer": "el / la más usado/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-243aa6b7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el / la más usado/-a",
+        "answer": "der / die / das meist verwendete",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc69108d-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "täglich",
+        "answer": "diario/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-fc69108d-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "diario/-a",
+        "answer": "täglich",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9fc521f9-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Haupt-",
+        "answer": "principal",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-9fc521f9-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "principal",
+        "answer": "Haupt-",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-91c054d5-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Radweg",
+        "answer": "la ciclovía",
+        "distractors": [],
+        "explanation": "lateinamerikanisch"
+      },
+      {
+        "id": "es-l4-91c054d5-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la ciclovía",
+        "answer": "Radweg",
+        "distractors": [],
+        "explanation": "lateinamerikanisch"
+      },
+      {
+        "id": "es-l4-59b205cf-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "zurzeit",
+        "answer": "actualmente",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-59b205cf-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "actualmente",
+        "answer": "zurzeit",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a1bb7f74-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "verknüpft, untereinander verbunden",
+        "answer": "interconectado/-a",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-a1bb7f74-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "interconectado/-a",
+        "answer": "verknüpft, untereinander verbunden",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-417504bb-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Auto",
+        "answer": "el auto",
+        "distractors": [],
+        "explanation": "lateinamerikanisch; Auch: el coche"
+      },
+      {
+        "id": "es-l4-417504bb-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el auto",
+        "answer": "Auto",
+        "distractors": [],
+        "explanation": "lateinamerikanisch"
+      },
+      {
+        "id": "es-l4-4b151f2f-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Vorteil",
+        "answer": "la ventaja",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-4b151f2f-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la ventaja",
+        "answer": "Vorteil",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-51932429-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Umwelt",
+        "answer": "el medio ambiente",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-51932429-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el medio ambiente",
+        "answer": "Umwelt",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c10047fd-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "fördern, werben für",
+        "answer": "promocionar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-c10047fd-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "promocionar",
+        "answer": "fördern, werben für",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bcf89fb7-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "organisieren",
+        "answer": "organizar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-bcf89fb7-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "organizar",
+        "answer": "organisieren",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7de4cd01-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "jeden Sonntag",
+        "answer": "todos los domingos",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-7de4cd01-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "todos los domingos",
+        "answer": "jeden Sonntag",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0c646aa6-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Allee, breite Straße",
+        "answer": "la avenida",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-0c646aa6-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la avenida",
+        "answer": "Allee, breite Straße",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ff102ac1-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "Radfahrer/in",
+        "answer": "el / la ciclista",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-ff102ac1-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "el / la ciclista",
+        "answer": "Radfahrer/in",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-2f47093e-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "es geht darum",
+        "answer": "la idea es",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-2f47093e-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "la idea es",
+        "answer": "es geht darum",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-57edcf54-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "verwandeln",
+        "answer": "transformar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-57edcf54-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "transformar",
+        "answer": "verwandeln",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-31df4057-d",
+        "tag": "L4 · DE→ES",
+        "prompt": "gehen, wandern",
+        "answer": "caminar",
+        "distractors": [],
+        "explanation": ""
+      },
+      {
+        "id": "es-l4-31df4057-s",
+        "tag": "L4 · ES→DE",
+        "prompt": "caminar",
+        "answer": "gehen, wandern",
         "distractors": [],
         "explanation": ""
       }
@@ -18384,6 +21302,9 @@ $("#dl-clean").onclick = () => download(`${deck().name.replace(/\W+/g,"-").toLow
    - Ein Seed, dessen Tab der Nutzer geloescht hat, kommt nicht zurueck.
    - Karten, die neu in der Quelle stehen, werden ergaenzt; vorhandene
      Karten samt Fortschritt und eigenen Aenderungen bleiben unberuehrt.
+   - Karten, die aus der Quelle verschwunden sind, fliegen raus. Eigene Karten
+     (ohne Seed-ID) bleiben. Wandert eine Karte in ein anderes Deck, behaelt sie
+     ihren Fortschritt.
    Altbestand vor dieser Logik kennt nur das OSINT-Deck und hat es immer
    beim ersten Start bekommen — daher gilt es dort als bereits eingespielt. */
 function syncSeeds(){
@@ -18397,6 +21318,21 @@ function syncSeeds(){
         legacy.seedIds = (SEEDS[0].cards||[]).map(c=>c.id); }   // geloeschte Karten bleiben weg
     }
   }
+  // Zwei Durchgaenge: erst entfernte Karten einsammeln, dann ergaenzen.
+  // Wandert eine Karte in ein anderes Deck, nimmt sie ihren Fortschritt mit.
+  const moved = {};
+  SEEDS.forEach(s => {
+    const d = Object.values(DB.decks).find(x => x.seed === s.key);
+    if(!d || !Array.isArray(d.seedIds)) return;
+    const live = new Set((s.cards||[]).map(c => c.id));
+    d.seedIds = d.seedIds.filter(id => {
+      if(live.has(id)) return true;
+      if(d.cards[id]) moved[id] = d.cards[id];
+      delete d.cards[id];
+      if(d.current === id) d.current = null;
+      return false;
+    });
+  });
   SEEDS.forEach(s => {
     const src = (s.cards||[]).filter(c => c && ID_OK.test(c.id||""));
     let d = Object.values(DB.decks).find(x => x.seed === s.key);
@@ -18413,6 +21349,9 @@ function syncSeeds(){
       d.seedIds.push(raw.id);
       if(d.cards[raw.id]) return;
       const c = newCard(raw, 0);
+      const was = moved[raw.id];
+      if(was) Object.assign(c, {box:was.box, due:0, intro:was.intro, mastered:was.mastered,
+                                right:was.right, wrong:was.wrong, lapses:was.lapses});
       if(c.prompt && c.answer) d.cards[c.id] = c;
     });
   });
